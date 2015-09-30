@@ -20,7 +20,7 @@ B(1), C(2), A(3), D(4), E(5)
 
 B(1), C(2), D(4), E(5)
 
-**Example**
+**Example:**
 
 In CAT B we move Product D one Place Up - so in front of Product C:
 
@@ -32,7 +32,7 @@ B(1), D(2), C(3), E(5)
 
 B(1), D(2), C(3), A(4), E(5)
 
-Steps to complete:
+### Steps to complete:
 
 1. Find visible neighbor of Product D = Produkt C(2)
 2. Find all products with a higher or equal sequence number to C except D = C(2), A(3), E(5)
