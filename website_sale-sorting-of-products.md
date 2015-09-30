@@ -23,6 +23,7 @@ B(1), C(2), D(4), E(5)
 **FULL RESULT:** B(1), D(2), C(3), A(4), E(5)
 
 Steps to complete:
+
 1. Find visible neighbor of Product D = Produkt C(2)
 2. Find all products with a higher or equal sequence number to C except D = C(2), A(3), E(5)
 3. Resort all found products beginning with sequence number of C + 1 = 3 = C(3), A(4), E(5)
