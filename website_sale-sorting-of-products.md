@@ -12,16 +12,17 @@ add a sequence field to the products and make them dragable in the backend
 ## Complex solution
 Find the current visible neighbour and exchange places
 
-##### CAT A:
+**CAT A**
 B(1), C(2), A(3), D(4), E(5)
 
-##### CAT B:
+**CAT B**
 B(1), C(2), D(4), E(5)
 
-##### Example: 
+**Example**
 In CAT B we move Product D one Place Up - so in front of Product C:
 
 **RESULT:** B(1), D(2), C(3), E(5)
+
 **FULL RESULT:** B(1), D(2), C(3), A(4), E(5)
 
 Steps to complete:
