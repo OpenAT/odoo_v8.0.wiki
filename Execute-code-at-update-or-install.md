@@ -1,5 +1,6 @@
 Information found here: 
 - https://www.odoo.com/fr_FR/forum/help-1/question/how-can-i-execute-a-sql-statement-on-module-update-and-installation-6131
+- http://www.mindissoftware.com/2014/11/22/Odoo-Load-Addons-And-Modules/
 
 The init function will only be called at addon update or install! See most reports e.g.: `addons/account/report/account_report`:
 
