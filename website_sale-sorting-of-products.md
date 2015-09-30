@@ -24,12 +24,10 @@ B(1), C(2), D(4), E(5)
 
 In CAT B we move Product D one Place Up - so in front of Product C:
 
-**RESULT:** 
-
+RESULT:
 B(1), D(2), C(3), E(5)
 
-**FULL RESULT:** 
-
+FULL RESULT:
 B(1), D(2), C(3), A(4), E(5)
 
 ### Steps to complete:
